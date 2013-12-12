@@ -1,4 +1,4 @@
-{code:c#}
+```csharp
 
 using System;
 using System.Collections.Generic;
@@ -80,4 +80,4 @@ namespace Irony.Samples {
   }
 }//namespace
 
-{code:c#}
+```
