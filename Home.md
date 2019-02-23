@@ -27,4 +27,4 @@ Windows 7, .NET Framework 4.0, Visual Studio 2010
 
 **My blog and other projects**  
 [Irony blog](http://irony-roman.blogspot.com/)  
-[VITA Application Framework](http://vita.codeplex.com)  
+[VITA Application Framework](https://github.com/rivantsov/vita)  
